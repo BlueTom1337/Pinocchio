@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ben — Digital Craft &amp; Web Studio</title>
+  <meta name="description" content="A clean, responsive portfolio and interactive showcase built purely with vanilla HTML, CSS, and JavaScript.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ben Studio Home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span class="brand-text">Ben.dev</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="accent-picker" role="group" aria-label="Accent color">
+          <button type="button" class="accent-dot is-active" data-accent="indigo" aria-label="Indigo accent" aria-pressed="true"></button>
+          <button type="button" class="accent-dot" data-accent="emerald" aria-label="Emerald accent" aria-pressed="false"></button>
+          <button type="button" class="accent-dot" data-accent="coral" aria-label="Coral accent" aria-pressed="false"></button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span>Pure HTML, CSS &amp; JavaScript</span>
+          </div>
+          <h1>Fast, thoughtful websites without the bloat.</h1>
+          <p class="hero-lead">
+            Designed for clarity, accessibility, and speed. Zero frameworks, zero external dependencies—just semantic markup, modern CSS variables, and clean vanilla JavaScript.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#work">Explore projects</a>
+            <a class="btn btn-secondary" href="#contact">Start a conversation</a>
+          </div>
+          <dl class="hero-metrics">
+            <div>
+              <dt>Dependencies</dt>
+              <dd>0</dd>
+            </div>
+            <div>
+              <dt>Build step</dt>
+              <dd>None</dd>
+            </div>
+            <div>
+              <dt>Responsive</dt>
+              <dd>100%</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-card" aria-label="Studio status card">
+          <div class="card-topbar">
+            <span class="window-dots" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </span>
+            <span class="card-label">workspace/Website</span>
+          </div>
+          <div class="card-body">
+            <div class="status-row">
+              <span class="muted">Local Time</span>
+              <strong id="live-clock" class="mono">--:--:--</strong>
+            </div>
+            <div class="status-row">
+              <span class="muted">Stack</span>
+              <strong class="mono">HTML5 / CSS3 / ES6+</strong>
+            </div>
+            <div class="status-row">
+              <span class="muted">Theme</span>
+              <strong id="theme-status" class="mono">Light</strong>
+            </div>
+            <div class="code-preview" aria-label="Sample code snippet">
+              <pre><code>const site = {
+  frameworks: false,
+  accessible: true,
+  speed: "instant"
+};</code></pre>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Projects built with clean fundamentals</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Apps</button>
+            <button type="button" class="filter-btn" data-filter="ui" aria-pressed="false">Interfaces</button>
+            <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Tools</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-category="web" data-project-id="ledger">
+            <div class="project-thumb thumb-one" aria-hidden="true">
+              <span>01</span>
+            </div>
+            <div class="project-content">
+              <span class="tag">Web App</span>
+              <h3>Pulse Budget Tracker</h3>
+              <p>Offline-first expense tracker using LocalStorage, accessible charts, and keyboard-first entry.</p>
+              <button type="button" class="text-btn open-modal-btn" data-project-id="ledger">View details &rarr;</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ui" data-project-id="editorial">
+            <div class="project-thumb thumb-two" aria-hidden="true">
+              <span>02</span>
+            </div>
+            <div class="project-content">
+              <span class="tag">Interface</span>
+              <h3>Monograph Reader</h3>
+              <p>Long-form reading layout with customizable typography, dark mode, and automatic reading progress.</p>
+              <button type="button" class="text-btn open-modal-btn" data-project-id="editorial">View details &rarr;</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="tools" data-project-id="palette">
+            <div class="project-thumb thumb-three" aria-hidden="true">
+              <span>03</span>
+            </div>
+            <div class="project-content">
+              <span class="tag">Developer Tool</span>
+              <h3>Contrast &amp; Token Lab</h3>
+              <p>Live WCAG contrast checker and CSS custom-property generator with one-click export.</p>
+              <button type="button" class="text-btn open-modal-btn" data-project-id="palette">View details &rarr;</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web" data-project-id="focus">
+            <div class="project-thumb thumb-four" aria-hidden="true">
+              <span>04</span>
+            </div>
+            <div class="project-content">
+              <span class="tag">Web App</span>
+              <h3>Cadence Focus Timer</h3>
+              <p>Distraction-free interval timer with session notes and Web Audio chimes.</p>
+              <button type="button" class="text-btn open-modal-btn" data-project-id="focus">View details &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2>What goes into every build</h2>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Semantic Markup</h3>
+            <p>Clean HTML5 landmarks, logical heading hierarchy, and screen-reader-friendly controls.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M3 9h18M9 21V9"></path>
+              </svg>
+            </div>
+            <h3>Adaptive Layouts</h3>
+            <p>Modern CSS Grid and Flexbox systems that scale gracefully from mobile screens to wide monitors.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>Instant Performance</h3>
+            <p>No bundle overhead or runtime hydration delays. Opens directly in any modern browser.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Questions</p>
+            <h2>Frequently asked</h2>
+          </div>
+        </div>
+
+        <div class="accordion reveal">
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="faq-1">
+              <span>Can I edit this site directly without installing Node or build tools?</span>
+              <span class="accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="faq-1" class="accordion-panel">
+              <p>Yes. Every file is standard HTML, CSS, and JavaScript. Edit any file in your editor and refresh your browser to see changes immediately.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>How are dark mode and accent colors persisted?</span>
+              <span class="accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="faq-2" class="accordion-panel" hidden>
+              <p>Preferences are stored locally in <code>localStorage</code> and fall back to your system <code>prefers-color-scheme</code> setting on first visit.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>How do I customize the projects and copy?</span>
+              <span class="accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="faq-3" class="accordion-panel" hidden>
+              <p>Update the markup in <code>index.html</code>, adjust design tokens at the top of <code>styles.css</code>, and edit the project modal details in <code>script.js</code>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let&rsquo;s build something solid</h2>
+          <p class="muted">
+            Fill out the form to validate your message and generate a formatted draft you can copy with one click.
+          </p>
+        </div>
+
+        <form id="contact-form" class="contact-form reveal" novalidate>
+          <div class="field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" placeholder="Alex Rivera" required autocomplete="name">
+          </div>
+
+          <div class="field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" placeholder="alex@example.com" required autocomplete="email">
+          </div>
+
+          <div class="field">
+            <label for="contact-topic">Topic</label>
+            <select id="contact-topic" name="topic">
+              <option value="Website Build">Website Build</option>
+              <option value="UI / Design System">UI / Design System</option>
+              <option value="Performance Audit">Performance Audit</option>
+              <option value="General Inquiry">General Inquiry</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Tell me a bit about what you're working on..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Prepare message</button>
+            <button type="button" id="copy-message-btn" class="btn btn-secondary" hidden>Copy draft</button>
+          </div>
+
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Ben.dev &mdash; Built with vanilla HTML, CSS, and JS.</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modal-category" class="tag">Project</span>
+          <h3 id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" id="modal-close" class="icon-btn" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <p id="modal-summary" class="modal-summary"></p>
+      <h4 class="modal-subtitle">Highlights</h4>
+      <ul id="modal-highlights" class="modal-list"></ul>
+      <div id="modal-stack" class="modal-stack"></div>
+    </div>
+  </div>
+</body>
+</html>
