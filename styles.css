@@ -568,6 +568,43 @@ pre,
   text-decoration: underline;
 }
 
+/* Centerpiece Cat Spotlight */
+.spotlight-section {
+  text-align: center;
+}
+
+.spotlight-header {
+  margin-bottom: 1.75rem;
+}
+
+.spotlight-header h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  letter-spacing: -0.02em;
+}
+
+.cat-frame {
+  margin: 0 auto;
+  max-width: 640px;
+  padding: 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+}
+
+.cat-frame img {
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--radius) - 4px);
+  object-fit: cover;
+}
+
+.cat-frame figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.92rem;
+}
+
 /* Features */
 .features-grid {
   display: grid;
