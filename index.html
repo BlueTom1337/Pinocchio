@@ -1,38 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ben — Digital Craft &amp; Web Studio</title>
-  <meta name="description" content="A clean, responsive portfolio and interactive showcase built purely with vanilla HTML, CSS, and JavaScript.">
+  <title>Rettet die Krippe Pinocchio</title>
+  <meta name="description" content="Informations- und Unterstützungsseite der Elterninitiative zum Erhalt der Krippe Pinocchio.">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <a class="skip-link" href="#main-content">Direkt zum Inhalt springen</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Ben Studio Home">
-        <span class="brand-mark" aria-hidden="true">B</span>
-        <span class="brand-text">Ben.dev</span>
+      <a class="brand" href="#top" aria-label="Rettet die Krippe Pinocchio – Start">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5L12 3l9 7.5"></path>
+            <path d="M5 9.5V20h14V9.5"></path>
+            <path d="M9.5 20v-5.5h5V20"></path>
+          </svg>
+        </span>
+        <span class="brand-text">Rettet die Krippe Pinocchio</span>
       </a>
 
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a href="#work">Work</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
+      <nav id="site-nav" class="site-nav" aria-label="Hauptnavigation">
+        <a href="#situation">Situation</a>
+        <a href="#verlauf">Stand</a>
+        <a href="#helfen">Helfen</a>
+        <a href="#faq">Fragen</a>
+        <a href="#contact">Kontakt</a>
       </nav>
 
       <div class="header-actions">
-        <div class="accent-picker" role="group" aria-label="Accent color">
-          <button type="button" class="accent-dot is-active" data-accent="indigo" aria-label="Indigo accent" aria-pressed="true"></button>
-          <button type="button" class="accent-dot" data-accent="emerald" aria-label="Emerald accent" aria-pressed="false"></button>
-          <button type="button" class="accent-dot" data-accent="coral" aria-label="Coral accent" aria-pressed="false"></button>
-        </div>
-
-        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" aria-pressed="false">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Dunkles Design aktivieren" aria-pressed="false">
           <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
@@ -42,7 +43,7 @@
           </svg>
         </button>
 
-        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-label="Navigationsmenü öffnen" aria-expanded="false" aria-controls="site-nav">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16"></path>
           </svg>
@@ -57,184 +58,179 @@
         <div class="hero-copy">
           <div class="pill">
             <span class="pill-dot" aria-hidden="true"></span>
-            <span>Pure HTML, CSS &amp; JavaScript</span>
+            <span>Elterninitiative · Dringender Appell</span>
           </div>
-          <h1>Fast, thoughtful websites without the bloat.</h1>
+          <h1>Rettet die Krippe Pinocchio</h1>
           <p class="hero-lead">
-            Designed for clarity, accessibility, and speed. Zero frameworks, zero external dependencies—just semantic markup, modern CSS variables, and clean vanilla JavaScript.
+            Aufgrund einer Insolvenz soll die Krippe Pinocchio geschlossen werden. Kinder würden ihre vertraute Umgebung verlieren und Familien stünden plötzlich ohne verlässliche Betreuung da. Gemeinsam suchen wir nach einer tragfähigen Lösung für den Weiterbetrieb.
           </p>
           <div class="hero-cta">
-            <a class="btn btn-primary" href="#work">Explore projects</a>
-            <a class="btn btn-secondary" href="#contact">Start a conversation</a>
+            <a class="btn btn-primary" href="#helfen">Jetzt unterstützen</a>
+            <a class="btn btn-secondary" href="#situation">Situation verstehen</a>
           </div>
-          <dl class="hero-metrics">
-            <div>
-              <dt>Dependencies</dt>
-              <dd>0</dd>
-            </div>
-            <div>
-              <dt>Build step</dt>
-              <dd>None</dd>
-            </div>
-            <div>
-              <dt>Responsive</dt>
-              <dd>100%</dd>
-            </div>
-          </dl>
+          <p class="hero-note">
+            Standort: <strong>[Ort / Stadtteil eintragen]</strong> &middot; Betroffene Plätze: <strong>[Anzahl eintragen]</strong>
+          </p>
         </div>
 
-        <aside class="hero-card" aria-label="Studio status card">
-          <div class="card-topbar">
-            <span class="window-dots" aria-hidden="true">
-              <i></i><i></i><i></i>
-            </span>
-            <span class="card-label">workspace/Website</span>
+        <aside class="summary-card" aria-label="Wichtigste Fakten auf einen Blick">
+          <div class="summary-header">
+            <span class="summary-eyebrow">Auf einen Blick</span>
+            <h2>Worum es geht</h2>
           </div>
-          <div class="card-body">
-            <div class="status-row">
-              <span class="muted">Local Time</span>
-              <strong id="live-clock" class="mono">--:--:--</strong>
+          <dl class="summary-list">
+            <div>
+              <dt>Einrichtung</dt>
+              <dd>Krippe Pinocchio</dd>
             </div>
-            <div class="status-row">
-              <span class="muted">Stack</span>
-              <strong class="mono">HTML5 / CSS3 / ES6+</strong>
+            <div>
+              <dt>Anlass</dt>
+              <dd>Drohende Schließung wegen Insolvenz</dd>
             </div>
-            <div class="status-row">
-              <span class="muted">Theme</span>
-              <strong id="theme-status" class="mono">Light</strong>
+            <div>
+              <dt>Unser Ziel</dt>
+              <dd>Erhalt der Krippe &amp; neuer Träger bzw. Übergangslösung</dd>
             </div>
-            <div class="code-preview" aria-label="Sample code snippet">
-              <pre><code>const site = {
-  frameworks: false,
-  accessible: true,
-  speed: "instant"
-};</code></pre>
+            <div>
+              <dt>Nächster Schritt</dt>
+              <dd>Gespräche, Öffentlichkeit &amp; Unterstützer gewinnen</dd>
             </div>
-          </div>
+          </dl>
         </aside>
       </div>
     </section>
 
-    <section id="work" class="section">
+    <section id="situation" class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
-          <div>
-            <p class="eyebrow">Selected Work</p>
-            <h2>Projects built with clean fundamentals</h2>
-          </div>
-          <div class="filter-bar" role="group" aria-label="Filter projects by category">
-            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
-            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Apps</button>
-            <button type="button" class="filter-btn" data-filter="ui" aria-pressed="false">Interfaces</button>
-            <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Tools</button>
-          </div>
+          <p class="eyebrow">Hintergrund</p>
+          <h2>Die Situation einfach erklärt</h2>
+          <p class="section-lead">Die drei wichtigsten Punkte für Eltern, Nachbarschaft, Politik und mögliche Träger.</p>
         </div>
 
-        <div class="projects-grid">
-          <article class="project-card reveal" data-category="web" data-project-id="ledger">
-            <div class="project-thumb thumb-one" aria-hidden="true">
-              <span>01</span>
+        <div class="cards-grid three-col">
+          <article class="info-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 8v4M12 16h.01"></path>
+              </svg>
             </div>
-            <div class="project-content">
-              <span class="tag">Web App</span>
-              <h3>Pulse Budget Tracker</h3>
-              <p>Offline-first expense tracker using LocalStorage, accessible charts, and keyboard-first entry.</p>
-              <button type="button" class="text-btn open-modal-btn" data-project-id="ledger">View details &rarr;</button>
-            </div>
+            <h3>1. Was ist passiert?</h3>
+            <p>
+              Der bisherige Betrieb steht infolge einer Insolvenz vor der Schließung. Ohne schnelles Handeln droht den Kindern der abrupte Verlust ihrer gewohnten Betreuungsgruppe.
+            </p>
           </article>
 
-          <article class="project-card reveal" data-category="ui" data-project-id="editorial">
-            <div class="project-thumb thumb-two" aria-hidden="true">
-              <span>02</span>
+          <article class="info-card reveal">
+            <div class="card-icon card-icon-sage" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+              </svg>
             </div>
-            <div class="project-content">
-              <span class="tag">Interface</span>
-              <h3>Monograph Reader</h3>
-              <p>Long-form reading layout with customizable typography, dark mode, and automatic reading progress.</p>
-              <button type="button" class="text-btn open-modal-btn" data-project-id="editorial">View details &rarr;</button>
-            </div>
+            <h3>2. Warum Pinocchio zählt</h3>
+            <p>
+              Für Kleinkinder sind feste Bezugspersonen, verlässliche Abläufe und ein geschützter Raum entscheidend. Gleichzeitig ermöglicht die Krippe den Familien die Vereinbarkeit von Familie und Beruf.
+            </p>
           </article>
 
-          <article class="project-card reveal" data-category="tools" data-project-id="palette">
-            <div class="project-thumb thumb-three" aria-hidden="true">
-              <span>03</span>
+          <article class="info-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
             </div>
-            <div class="project-content">
-              <span class="tag">Developer Tool</span>
-              <h3>Contrast &amp; Token Lab</h3>
-              <p>Live WCAG contrast checker and CSS custom-property generator with one-click export.</p>
-              <button type="button" class="text-btn open-modal-btn" data-project-id="palette">View details &rarr;</button>
-            </div>
-          </article>
-
-          <article class="project-card reveal" data-category="web" data-project-id="focus">
-            <div class="project-thumb thumb-four" aria-hidden="true">
-              <span>04</span>
-            </div>
-            <div class="project-content">
-              <span class="tag">Web App</span>
-              <h3>Cadence Focus Timer</h3>
-              <p>Distraction-free interval timer with session notes and Web Audio chimes.</p>
-              <button type="button" class="text-btn open-modal-btn" data-project-id="focus">View details &rarr;</button>
-            </div>
+            <h3>3. Was wir erreichen wollen</h3>
+            <p>
+              Wir setzen uns für eine geordnete Fortführung ein – etwa durch einen neuen Träger, eine kommunale Lösung oder eine gemeinsame Überbrückung gemeinsam mit dem pädagogischen Team.
+            </p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="spotlight" class="section spotlight-section" aria-label="Featured Cat">
-      <div class="container narrow">
-        <div class="spotlight-header reveal">
-          <p class="eyebrow">Centerpiece</p>
-          <h2>Studio Mascot</h2>
+    <section id="verlauf" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Aktueller Stand</p>
+          <h2>Wo wir gerade stehen</h2>
         </div>
-        <figure class="cat-frame reveal">
-          <img src="cat.jpg" alt="Portrait of a friendly ginger-and-cream tabby cat sitting on a linen cushion in warm natural light" loading="lazy">
-          <figcaption class="muted">Pinocchio&rsquo;s resident studio companion.</figcaption>
-        </figure>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-step">Schritt 1</span>
+            <h3>Insolvenz &amp; drohende Schließung bekannt</h3>
+            <p>Eltern wurden über die wirtschaftliche Lage und die geplante Schließung zum <strong>[Datum / Frist eintragen]</strong> informiert.</p>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-step">Schritt 2</span>
+            <h3>Elterninitiative &amp; erste Gespräche</h3>
+            <p>Betroffene Familien vernetzen sich, informieren Öffentlichkeit sowie Kommune und sprechen potenzielle Träger an.</p>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-step">Schritt 3</span>
+            <h3>Lösung für den Weiterbetrieb sichern</h3>
+            <p>Ziel ist eine verbindliche Perspektive, damit die Kinder in ihrer Krippe bleiben können und das Team eine Zukunft hat.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <section id="capabilities" class="section section-alt">
+    <section id="helfen" class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
-          <div>
-            <p class="eyebrow">Capabilities</p>
-            <h2>What goes into every build</h2>
-          </div>
+          <p class="eyebrow">Mitmachen</p>
+          <h2>So können Sie konkret helfen</h2>
+          <p class="section-lead">Jede Unterstützung hilft – ob durch Weiterverbreiten, Kontakte oder direkte Beteiligung.</p>
         </div>
 
-        <div class="features-grid">
-          <article class="feature-card reveal">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
+        <div class="cards-grid two-col">
+          <article class="action-card reveal">
+            <span class="badge">Öffentlichkeit</span>
+            <h3>Aufmerksamkeit teilen</h3>
+            <p>
+              Leiten Sie diesen Aufruf an Nachbarn, Freunde, Elternbeiräte oder lokale Medien weiter. Je mehr Menschen von der Lage erfahren, desto größer ist die Chance auf eine Lösung.
+            </p>
+            <div class="action-footer">
+              <button type="button" id="copy-share-btn" class="btn btn-primary">Infotext zum Teilen kopieren</button>
+              <span id="share-status" class="inline-status" role="status" aria-live="polite"></span>
             </div>
-            <h3>Semantic Markup</h3>
-            <p>Clean HTML5 landmarks, logical heading hierarchy, and screen-reader-friendly controls.</p>
           </article>
 
-          <article class="feature-card reveal">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
-                <path d="M3 9h18M9 21V9"></path>
-              </svg>
+          <article class="action-card reveal">
+            <span class="badge">Unterschriften</span>
+            <h3>Petition &amp; Rückhalt zeigen</h3>
+            <p>
+              Unterstützen Sie unseren Appell an Entscheidungsträger und zeigen Sie, wie wichtig der Erhalt der Betreuungsplätze vor Ort ist.
+            </p>
+            <div class="action-footer">
+              <a class="btn btn-secondary" href="#contact">Unterstützung melden</a>
+              <span class="muted small-note">Platzhalter: [Link zur Petition ergänzen]</span>
             </div>
-            <h3>Adaptive Layouts</h3>
-            <p>Modern CSS Grid and Flexbox systems that scale gracefully from mobile screens to wide monitors.</p>
           </article>
 
-          <article class="feature-card reveal">
-            <div class="feature-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-              </svg>
+          <article class="action-card reveal">
+            <span class="badge">Netzwerk</span>
+            <h3>Träger &amp; Kontakte vermitteln</h3>
+            <p>
+              Sie kennen einen freien Träger, engagieren sich in der Kommunalpolitik oder haben Erfahrung mit Trägerwechseln und Kita-Rettungen? Melden Sie sich bitte direkt bei uns.
+            </p>
+            <div class="action-footer">
+              <a class="btn btn-secondary" href="#contact">Kontakt aufnehmen</a>
             </div>
-            <h3>Instant Performance</h3>
-            <p>No bundle overhead or runtime hydration delays. Opens directly in any modern browser.</p>
+          </article>
+
+          <article class="action-card reveal">
+            <span class="badge">Förderung</span>
+            <h3>Spenden &amp; Sachhilfe vorbereiten</h3>
+            <p>
+              Falls ein Förderverein oder ein Treuhandkonto zur Überbrückung eingerichtet wird, veröffentlichen wir hier alle geprüften Daten transparent.
+            </p>
+            <div class="action-footer">
+              <span class="muted small-note">Platzhalter: [Spendenkonto / Förderverein bei Bedarf ergänzen]</span>
+            </div>
           </article>
         </div>
       </div>
@@ -243,40 +239,48 @@
     <section id="faq" class="section">
       <div class="container narrow">
         <div class="section-head reveal">
-          <div>
-            <p class="eyebrow">Questions</p>
-            <h2>Frequently asked</h2>
-          </div>
+          <p class="eyebrow">Antworten</p>
+          <h2>Häufige Fragen</h2>
         </div>
 
         <div class="accordion reveal">
           <div class="accordion-item">
             <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="faq-1">
-              <span>Can I edit this site directly without installing Node or build tools?</span>
+              <span>Warum soll die Krippe Pinocchio geschlossen werden?</span>
               <span class="accordion-plus" aria-hidden="true"></span>
             </button>
             <div id="faq-1" class="accordion-panel">
-              <p>Yes. Every file is standard HTML, CSS, and JavaScript. Edit any file in your editor and refresh your browser to see changes immediately.</p>
+              <p>Grund ist eine Insolvenz, durch die der bisherige Betrieb akut gefährdet ist. Weitere geprüfte Details zum Verfahren ergänzen wir fortlaufend hier.</p>
             </div>
           </div>
 
           <div class="accordion-item">
             <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-2">
-              <span>How are dark mode and accent colors persisted?</span>
+              <span>Wer steht hinter dieser Webseite?</span>
               <span class="accordion-plus" aria-hidden="true"></span>
             </button>
             <div id="faq-2" class="accordion-panel" hidden>
-              <p>Preferences are stored locally in <code>localStorage</code> and fall back to your system <code>prefers-color-scheme</code> setting on first visit.</p>
+              <p>Diese Seite wird von betroffenen Eltern der Krippe Pinocchio aufgebaut, um sachlich zu informieren und Unterstützer, Presse sowie mögliche neue Träger zusammenzubringen.</p>
             </div>
           </div>
 
           <div class="accordion-item">
             <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-3">
-              <span>How do I customize the projects and copy?</span>
+              <span>Wie können mögliche neue Träger oder die Presse Kontakt aufnehmen?</span>
               <span class="accordion-plus" aria-hidden="true"></span>
             </button>
             <div id="faq-3" class="accordion-panel" hidden>
-              <p>Update the markup in <code>index.html</code>, adjust design tokens at the top of <code>styles.css</code>, and edit the project modal details in <code>script.js</code>.</p>
+              <p>Nutzen Sie einfach das Kontaktformular weiter unten oder schreiben Sie direkt an die hinterlegte Ansprechperson (<code>[E-Mail-Adresse eintragen]</code>).</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-4">
+              <span>Was passiert, wenn keine schnelle Lösung gefunden wird?</span>
+              <span class="accordion-plus" aria-hidden="true"></span>
+            </button>
+            <div id="faq-4" class="accordion-panel" hidden>
+              <p>Viele Familien verlieren kurzfristig einen Betreuungsplatz – in einer Altersgruppe, in der Ausweichplätze oft kaum verfügbar sind. Genau deshalb bündeln wir jetzt alle Kräfte für den Erhalt.</p>
             </div>
           </div>
         </div>
@@ -286,42 +290,47 @@
     <section id="contact" class="section section-alt">
       <div class="container contact-grid">
         <div class="reveal">
-          <p class="eyebrow">Contact</p>
-          <h2>Let&rsquo;s build something solid</h2>
+          <p class="eyebrow">Kontakt</p>
+          <h2>Mit uns in Verbindung treten</h2>
           <p class="muted">
-            Fill out the form to validate your message and generate a formatted draft you can copy with one click.
+            Sie möchten helfen, einen Kontakt vermitteln oder als Presse anfragen? Schreiben Sie uns – die Seite prüft Ihre Eingabe direkt im Browser und erstellt eine kopierbare Nachricht.
           </p>
+          <div class="contact-box">
+            <p><strong>Direktkontakt:</strong> [Name / Elterninitiative eintragen]</p>
+            <p><strong>E-Mail:</strong> [kontakt@beispiel.de eintragen]</p>
+            <p><strong>Ort:</strong> [Straße, PLZ Ort eintragen]</p>
+          </div>
         </div>
 
         <form id="contact-form" class="contact-form reveal" novalidate>
           <div class="field">
-            <label for="contact-name">Name</label>
-            <input id="contact-name" name="name" type="text" placeholder="Alex Rivera" required autocomplete="name">
+            <label for="contact-name">Ihr Name</label>
+            <input id="contact-name" name="name" type="text" placeholder="Max Mustermann" required autocomplete="name">
           </div>
 
           <div class="field">
-            <label for="contact-email">Email</label>
-            <input id="contact-email" name="email" type="email" placeholder="alex@example.com" required autocomplete="email">
+            <label for="contact-email">Ihre E-Mail-Adresse</label>
+            <input id="contact-email" name="email" type="email" placeholder="name@beispiel.de" required autocomplete="email">
           </div>
 
           <div class="field">
-            <label for="contact-topic">Topic</label>
+            <label for="contact-topic">Wie möchten Sie unterstützen?</label>
             <select id="contact-topic" name="topic">
-              <option value="Website Build">Website Build</option>
-              <option value="UI / Design System">UI / Design System</option>
-              <option value="Performance Audit">Performance Audit</option>
-              <option value="General Inquiry">General Inquiry</option>
+              <option value="Elternteil / Familie">Elternteil / betroffene Familie</option>
+              <option value="Möglicher Träger / Politik">Möglicher Träger / Politik</option>
+              <option value="Presse / Öffentlichkeit">Presse / Öffentlichkeit</option>
+              <option value="Allgemeine Unterstützung">Allgemeine Unterstützung</option>
             </select>
           </div>
 
           <div class="field">
-            <label for="contact-message">Message</label>
-            <textarea id="contact-message" name="message" rows="4" placeholder="Tell me a bit about what you're working on..." required></textarea>
+            <label for="contact-message">Nachricht</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Wie können wir gemeinsam helfen oder wer kann weitervermitteln?" required></textarea>
           </div>
 
           <div class="form-actions">
-            <button type="submit" class="btn btn-primary">Prepare message</button>
-            <button type="button" id="copy-message-btn" class="btn btn-secondary" hidden>Copy draft</button>
+            <button type="submit" class="btn btn-primary">Nachricht vorbereiten</button>
+            <button type="button" id="copy-message-btn" class="btn btn-secondary" hidden>Nachricht kopieren</button>
           </div>
 
           <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
@@ -332,30 +341,9 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> Ben.dev &mdash; Built with vanilla HTML, CSS, and JS.</p>
-      <a href="#top">Back to top &uarr;</a>
+      <p>&copy; <span id="year">2026</span> Elterninitiative „Rettet die Krippe Pinocchio“ &middot; Hinweis: Platzhalter vor Veröffentlichung mit Impressum &amp; Kontaktdaten ergänzen.</p>
+      <a href="#top">Nach oben &uarr;</a>
     </div>
   </footer>
-
-  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-    <div class="modal-backdrop" data-close-modal></div>
-    <div class="modal-dialog">
-      <div class="modal-header">
-        <div>
-          <span id="modal-category" class="tag">Project</span>
-          <h3 id="modal-title">Project Title</h3>
-        </div>
-        <button type="button" id="modal-close" class="icon-btn" aria-label="Close project details">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <path d="M18 6L6 18M6 6l12 12"></path>
-          </svg>
-        </button>
-      </div>
-      <p id="modal-summary" class="modal-summary"></p>
-      <h4 class="modal-subtitle">Highlights</h4>
-      <ul id="modal-highlights" class="modal-list"></ul>
-      <div id="modal-stack" class="modal-stack"></div>
-    </div>
-  </div>
 </body>
 </html>
