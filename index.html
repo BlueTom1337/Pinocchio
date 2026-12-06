@@ -3,347 +3,340 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rettet die Krippe Pinocchio</title>
-  <meta name="description" content="Informations- und Unterstützungsseite der Elterninitiative zum Erhalt der Krippe Pinocchio.">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <title>Rette die Krippe Pinocchio</title>
+  <meta name="description" content="Elterninitiative zum Erhalt der Kinderkrippe Pinocchio. Nach der Insolvenz der AWO family GmbH droht der Verlust einer beliebten Einrichtung, von ca. 10 Arbeitsplätzen und Betreuungsplätzen für Kinder von 1 bis 3 Jahren.">
+  <link rel="canonical" href="https://rettet-krippe-pinocchio.de/">
+  <meta property="og:title" content="Rette die Krippe Pinocchio">
+  <meta property="og:description" content="Wir kämpfen für den Erhalt unserer Kinderkrippe, rund 10 Arbeitsplätze und die Geborgenheit unserer 1- bis 3-Jährigen.">
+  <meta property="og:url" content="https://rettet-krippe-pinocchio.de/">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Direkt zum Inhalt springen</a>
+  <a class="skip-link" href="#hauptinhalt">Zum Hauptinhalt springen</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Rettet die Krippe Pinocchio – Start">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 10.5L12 3l9 7.5"></path>
-            <path d="M5 9.5V20h14V9.5"></path>
-            <path d="M9.5 20v-5.5h5V20"></path>
-          </svg>
-        </span>
-        <span class="brand-text">Rettet die Krippe Pinocchio</span>
-      </a>
-
-      <nav id="site-nav" class="site-nav" aria-label="Hauptnavigation">
-        <a href="#situation">Situation</a>
-        <a href="#verlauf">Stand</a>
-        <a href="#helfen">Helfen</a>
-        <a href="#faq">Fragen</a>
-        <a href="#contact">Kontakt</a>
-      </nav>
-
-      <div class="header-actions">
-        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Dunkles Design aktivieren" aria-pressed="false">
-          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-
-        <button type="button" id="nav-toggle" class="icon-btn nav-toggle" aria-label="Navigationsmenü öffnen" aria-expanded="false" aria-controls="site-nav">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16"></path>
-          </svg>
-        </button>
-      </div>
-    </div>
+  <!-- Mobile Kopfleiste -->
+  <header class="mobile-topbar">
+    <a class="mobile-brand" href="index.html">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 21s-7-4.5-9.2-8.7C1.1 9.1 2.9 5 6.8 5c2.1 0 3.7 1.1 5.2 2.8C13.5 6.1 15.1 5 17.2 5c3.9 0 5.7 4.1 4 7.3C19 16.5 12 21 12 21z" fill="#C4492E"/>
+      </svg>
+      <span>Rette die Krippe Pinocchio</span>
+    </a>
+    <button id="mobile-menu-toggle" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="sidebar">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      Menü
+    </button>
   </header>
 
-  <main id="main-content">
-    <section id="top" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="pill">
-            <span class="pill-dot" aria-hidden="true"></span>
-            <span>Elterninitiative · Dringender Appell</span>
-          </div>
-          <h1>Rettet die Krippe Pinocchio</h1>
-          <p class="hero-lead">
-            Aufgrund einer Insolvenz soll die Krippe Pinocchio geschlossen werden. Kinder würden ihre vertraute Umgebung verlieren und Familien stünden plötzlich ohne verlässliche Betreuung da. Gemeinsam suchen wir nach einer tragfähigen Lösung für den Weiterbetrieb.
-          </p>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#helfen">Jetzt unterstützen</a>
-            <a class="btn btn-secondary" href="#situation">Situation verstehen</a>
-          </div>
-          <p class="hero-note">
-            Standort: <strong>[Ort / Stadtteil eintragen]</strong> &middot; Betroffene Plätze: <strong>[Anzahl eintragen]</strong>
-          </p>
+  <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Linke Seitenleiste mit den drei weiterleitenden Abschnitten -->
+    <aside id="sidebar" class="sidebar" aria-label="Seitennavigation">
+      <a class="brand-card" href="index.html">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 21s-7-4.5-9.2-8.7C1.1 9.1 2.9 5 6.8 5c2.1 0 3.7 1.1 5.2 2.8C13.5 6.1 15.1 5 17.2 5c3.9 0 5.7 4.1 4 7.3C19 16.5 12 21 12 21z" fill="currentColor"/>
+          </svg>
         </div>
-
-        <aside class="summary-card" aria-label="Wichtigste Fakten auf einen Blick">
-          <div class="summary-header">
-            <span class="summary-eyebrow">Auf einen Blick</span>
-            <h2>Worum es geht</h2>
-          </div>
-          <dl class="summary-list">
-            <div>
-              <dt>Einrichtung</dt>
-              <dd>Krippe Pinocchio</dd>
-            </div>
-            <div>
-              <dt>Anlass</dt>
-              <dd>Drohende Schließung wegen Insolvenz</dd>
-            </div>
-            <div>
-              <dt>Unser Ziel</dt>
-              <dd>Erhalt der Krippe &amp; neuer Träger bzw. Übergangslösung</dd>
-            </div>
-            <div>
-              <dt>Nächster Schritt</dt>
-              <dd>Gespräche, Öffentlichkeit &amp; Unterstützer gewinnen</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </section>
-
-    <section id="situation" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Hintergrund</p>
-          <h2>Die Situation einfach erklärt</h2>
-          <p class="section-lead">Die drei wichtigsten Punkte für Eltern, Nachbarschaft, Politik und mögliche Träger.</p>
+        <div>
+          <div class="brand-title">Rette die Krippe Pinocchio</div>
+          <span class="brand-subtitle">Elterninitiative für unsere Kleinsten</span>
         </div>
+      </a>
 
-        <div class="cards-grid three-col">
-          <article class="info-card reveal">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <path d="M12 8v4M12 16h.01"></path>
-              </svg>
-            </div>
-            <h3>1. Was ist passiert?</h3>
-            <p>
-              Der bisherige Betrieb steht infolge einer Insolvenz vor der Schließung. Ohne schnelles Handeln droht den Kindern der abrupte Verlust ihrer gewohnten Betreuungsgruppe.
-            </p>
-          </article>
-
-          <article class="info-card reveal">
-            <div class="card-icon card-icon-sage" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
-              </svg>
-            </div>
-            <h3>2. Warum Pinocchio zählt</h3>
-            <p>
-              Für Kleinkinder sind feste Bezugspersonen, verlässliche Abläufe und ein geschützter Raum entscheidend. Gleichzeitig ermöglicht die Krippe den Familien die Vereinbarkeit von Familie und Beruf.
-            </p>
-          </article>
-
-          <article class="info-card reveal">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <nav aria-label="Bereiche auf der linken Seite">
+        <p class="sidebar-section-label">Bereiche</p>
+        <div class="sidebar-nav-sections">
+          <a class="nav-section-card" href="wer-sind-wir.html">
+            <span class="nav-section-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
                 <circle cx="9" cy="7" r="4"></circle>
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
               </svg>
-            </div>
-            <h3>3. Was wir erreichen wollen</h3>
-            <p>
-              Wir setzen uns für eine geordnete Fortführung ein – etwa durch einen neuen Träger, eine kommunale Lösung oder eine gemeinsame Überbrückung gemeinsam mit dem pädagogischen Team.
-            </p>
-          </article>
+            </span>
+            <span class="nav-section-text">
+              <span class="nav-section-title">Wer sind wir?</span>
+              <span class="nav-section-desc">Die Eltern, Kinder &amp; Geschichte hinter unserem Einsatz</span>
+            </span>
+          </a>
+
+          <a class="nav-section-card" href="presse.html">
+            <span class="nav-section-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"></path>
+                <path d="M18 14h-8"></path>
+                <path d="M15 18h-5"></path>
+                <path d="M10 6h8v4h-8V6Z"></path>
+              </svg>
+            </span>
+            <span class="nav-section-text">
+              <span class="nav-section-title">Beiträge in der Presse</span>
+              <span class="nav-section-desc">Berichte, Stimmen &amp; Fakten für Redaktionen</span>
+            </span>
+          </a>
+
+          <a class="nav-section-card" href="kontakt.html">
+            <span class="nav-section-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </span>
+            <span class="nav-section-text">
+              <span class="nav-section-title">Kontakt</span>
+              <span class="nav-section-desc">Instagram-Seite, QR-Code &amp; direkte Unterstützung</span>
+            </span>
+          </a>
+
+          <a class="nav-section-card" href="https://www.awo-family.de/kindertagesstaetten/alsbach-haehnlein/krippe-pinocchio/" target="_blank" rel="noopener noreferrer">
+            <span class="nav-section-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </span>
+            <span class="nav-section-text">
+              <span class="nav-section-title">AWO Krippe Pinocchio ↗</span>
+              <span class="nav-section-desc">Offizielle Seite der Krippe bei der AWO family</span>
+            </span>
+          </a>
+        </div>
+
+        <a class="nav-home-link is-active" href="index.html" aria-current="page">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          </svg>
+          Startseite / Überblick
+        </a>
+      </nav>
+
+      <div class="sidebar-status-box">
+        <div class="sidebar-status-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Jetzt zählt jede Stimme
+        </div>
+        <p>
+          <strong>Krippe Pinocchio</strong> (bisher AWO family GmbH): Es geht um
+          <strong>ca. 10 Arbeitsplätze</strong> und die verlässliche Betreuung von Kindern zwischen
+          <strong>1 und 3 Jahren</strong>.
+        </p>
+        <div class="sidebar-domain">
+          <span>rettet-krippe-pinocchio.de</span>
+          <a href="kontakt.html">Mitmachen →</a>
         </div>
       </div>
-    </section>
+    </aside>
 
-    <section id="verlauf" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Aktueller Stand</p>
-          <h2>Wo wir gerade stehen</h2>
-        </div>
+    <!-- Hauptbereich -->
+    <main id="hauptinhalt" class="main-content">
+      <div class="content-container">
 
-        <ol class="timeline">
-          <li class="timeline-item reveal">
-            <span class="timeline-step">Schritt 1</span>
-            <h3>Insolvenz &amp; drohende Schließung bekannt</h3>
-            <p>Eltern wurden über die wirtschaftliche Lage und die geplante Schließung zum <strong>[Datum / Frist eintragen]</strong> informiert.</p>
-          </li>
-          <li class="timeline-item reveal">
-            <span class="timeline-step">Schritt 2</span>
-            <h3>Elterninitiative &amp; erste Gespräche</h3>
-            <p>Betroffene Familien vernetzen sich, informieren Öffentlichkeit sowie Kommune und sprechen potenzielle Träger an.</p>
-          </li>
-          <li class="timeline-item reveal">
-            <span class="timeline-step">Schritt 3</span>
-            <h3>Lösung für den Weiterbetrieb sichern</h3>
-            <p>Ziel ist eine verbindliche Perspektive, damit die Kinder in ihrer Krippe bleiben können und das Team eine Zukunft hat.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="helfen" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Mitmachen</p>
-          <h2>So können Sie konkret helfen</h2>
-          <p class="section-lead">Jede Unterstützung hilft – ob durch Weiterverbreiten, Kontakte oder direkte Beteiligung.</p>
-        </div>
-
-        <div class="cards-grid two-col">
-          <article class="action-card reveal">
-            <span class="badge">Öffentlichkeit</span>
-            <h3>Aufmerksamkeit teilen</h3>
-            <p>
-              Leiten Sie diesen Aufruf an Nachbarn, Freunde, Elternbeiräte oder lokale Medien weiter. Je mehr Menschen von der Lage erfahren, desto größer ist die Chance auf eine Lösung.
+        <!-- Hero -->
+        <section class="hero-card" aria-labelledby="hero-title">
+          <div class="hero-media">
+            <img src="assets/hero-pinocchio.jpg" alt="Warme Aquarell-Illustration eines hellen Krippenzimmers mit kleinem Pinocchio-Holzspielzeug, Bauklötzen und einer Elternhand, die schützend eine Kinderhand hält.">
+            <span class="hero-media-caption">Für Geborgenheit, verlässliche Bindungen und eine Zukunft für unsere Kleinsten</span>
+          </div>
+          <div class="hero-body">
+            <span class="eyebrow">Elternappell · Krippe Pinocchio</span>
+            <h1 id="hero-title">Rette die Krippe Pinocchio – kleine Kinder brauchen Verlässlichkeit, kein Aus.</h1>
+            <p class="lead">
+              Durch die Insolvenz der <strong>AWO family GmbH</strong> steht unsere geliebte Kinderkrippe Pinocchio
+              vor dem Aus. Der lokale Bürgermeister möchte den Standort nicht weiterführen. Doch hinter dieser
+              Entscheidung stehen keine bloßen Aktenzeichen – es geht um Kinder zwischen 1 und 3 Jahren, ihre
+              Vertrauenspersonen und rund 10 engagierte Arbeitsplätze.
             </p>
-            <div class="action-footer">
-              <button type="button" id="copy-share-btn" class="btn btn-primary">Infotext zum Teilen kopieren</button>
-              <span id="share-status" class="inline-status" role="status" aria-live="polite"></span>
-            </div>
-          </article>
-
-          <article class="action-card reveal">
-            <span class="badge">Unterschriften</span>
-            <h3>Petition &amp; Rückhalt zeigen</h3>
-            <p>
-              Unterstützen Sie unseren Appell an Entscheidungsträger und zeigen Sie, wie wichtig der Erhalt der Betreuungsplätze vor Ort ist.
-            </p>
-            <div class="action-footer">
-              <a class="btn btn-secondary" href="#contact">Unterstützung melden</a>
-              <span class="muted small-note">Platzhalter: [Link zur Petition ergänzen]</span>
-            </div>
-          </article>
-
-          <article class="action-card reveal">
-            <span class="badge">Netzwerk</span>
-            <h3>Träger &amp; Kontakte vermitteln</h3>
-            <p>
-              Sie kennen einen freien Träger, engagieren sich in der Kommunalpolitik oder haben Erfahrung mit Trägerwechseln und Kita-Rettungen? Melden Sie sich bitte direkt bei uns.
-            </p>
-            <div class="action-footer">
-              <a class="btn btn-secondary" href="#contact">Kontakt aufnehmen</a>
-            </div>
-          </article>
-
-          <article class="action-card reveal">
-            <span class="badge">Förderung</span>
-            <h3>Spenden &amp; Sachhilfe vorbereiten</h3>
-            <p>
-              Falls ein Förderverein oder ein Treuhandkonto zur Überbrückung eingerichtet wird, veröffentlichen wir hier alle geprüften Daten transparent.
-            </p>
-            <div class="action-footer">
-              <span class="muted small-note">Platzhalter: [Spendenkonto / Förderverein bei Bedarf ergänzen]</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq" class="section">
-      <div class="container narrow">
-        <div class="section-head reveal">
-          <p class="eyebrow">Antworten</p>
-          <h2>Häufige Fragen</h2>
-        </div>
-
-        <div class="accordion reveal">
-          <div class="accordion-item">
-            <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="faq-1">
-              <span>Warum soll die Krippe Pinocchio geschlossen werden?</span>
-              <span class="accordion-plus" aria-hidden="true"></span>
-            </button>
-            <div id="faq-1" class="accordion-panel">
-              <p>Grund ist eine Insolvenz, durch die der bisherige Betrieb akut gefährdet ist. Weitere geprüfte Details zum Verfahren ergänzen wir fortlaufend hier.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="kontakt.html">Jetzt auf Instagram unterstützen</a>
+              <a class="btn btn-secondary" href="wer-sind-wir.html">Wer wir sind</a>
+              <button class="btn btn-sage" type="button" data-copy-target="share-appeal-text" data-copy-feedback="Aufruf-Text kopiert – danke fürs Teilen!">
+                Aufruf teilen (Text kopieren)
+              </button>
             </div>
           </div>
+        </section>
 
-          <div class="accordion-item">
-            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-2">
-              <span>Wer steht hinter dieser Webseite?</span>
-              <span class="accordion-plus" aria-hidden="true"></span>
-            </button>
-            <div id="faq-2" class="accordion-panel" hidden>
-              <p>Diese Seite wird von betroffenen Eltern der Krippe Pinocchio aufgebaut, um sachlich zu informieren und Unterstützer, Presse sowie mögliche neue Träger zusammenzubringen.</p>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-3">
-              <span>Wie können mögliche neue Träger oder die Presse Kontakt aufnehmen?</span>
-              <span class="accordion-plus" aria-hidden="true"></span>
-            </button>
-            <div id="faq-3" class="accordion-panel" hidden>
-              <p>Nutzen Sie einfach das Kontaktformular weiter unten oder schreiben Sie direkt an die hinterlegte Ansprechperson (<code>[E-Mail-Adresse eintragen]</code>).</p>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq-4">
-              <span>Was passiert, wenn keine schnelle Lösung gefunden wird?</span>
-              <span class="accordion-plus" aria-hidden="true"></span>
-            </button>
-            <div id="faq-4" class="accordion-panel" hidden>
-              <p>Viele Familien verlieren kurzfristig einen Betreuungsplatz – in einer Altersgruppe, in der Ausweichplätze oft kaum verfügbar sind. Genau deshalb bündeln wir jetzt alle Kräfte für den Erhalt.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-alt">
-      <div class="container contact-grid">
-        <div class="reveal">
-          <p class="eyebrow">Kontakt</p>
-          <h2>Mit uns in Verbindung treten</h2>
-          <p class="muted">
-            Sie möchten helfen, einen Kontakt vermitteln oder als Presse anfragen? Schreiben Sie uns – die Seite prüft Ihre Eingabe direkt im Browser und erstellt eine kopierbare Nachricht.
+        <!-- Was auf dem Spiel steht -->
+        <section class="section-block" aria-labelledby="impact-heading">
+          <h2 id="impact-heading" class="section-heading">Was auf dem Spiel steht</h2>
+          <p class="section-intro">
+            Wenn eine gewachsene Krippe schließt, verliert ein Ort weit mehr als nur Räume. Er verliert ein Stück
+            Alltag, Vertrauen und Zukunftssicherheit für junge Familien.
           </p>
-          <div class="contact-box">
-            <p><strong>Direktkontakt:</strong> [Name / Elterninitiative eintragen]</p>
-            <p><strong>E-Mail:</strong> [kontakt@beispiel.de eintragen]</p>
-            <p><strong>Ort:</strong> [Straße, PLZ Ort eintragen]</p>
-          </div>
-        </div>
 
-        <form id="contact-form" class="contact-form reveal" novalidate>
-          <div class="field">
-            <label for="contact-name">Ihr Name</label>
-            <input id="contact-name" name="name" type="text" placeholder="Max Mustermann" required autocomplete="name">
-          </div>
+          <div class="card-grid-3">
+            <article class="card card-accent-terracotta">
+              <div class="stat-number">1–3 Jahre</div>
+              <h3>Verlust wichtiger Krippenplätze</h3>
+              <p>
+                Kleinkinder brauchen konstante Bezugspersonen, feste Rituale und ein sicheres Umfeld. Ein plötzlicher
+                Abbruch trifft genau die Jüngsten, die sich gerade erst behutsam eingewöhnt haben.
+              </p>
+            </article>
 
-          <div class="field">
-            <label for="contact-email">Ihre E-Mail-Adresse</label>
-            <input id="contact-email" name="email" type="email" placeholder="name@beispiel.de" required autocomplete="email">
-          </div>
+            <article class="card card-accent-amber">
+              <div class="stat-number">ca. 10</div>
+              <h3>Arbeitsplätze in Gefahr</h3>
+              <p>
+                Rund zehn liebevolle und qualifizierte Fachkräfte bangen um ihre berufliche Zukunft – Menschen, die
+                jeden Morgen mit Geduld, Wärme und Herz für unsere Kinder da sind.
+              </p>
+            </article>
 
-          <div class="field">
-            <label for="contact-topic">Wie möchten Sie unterstützen?</label>
-            <select id="contact-topic" name="topic">
-              <option value="Elternteil / Familie">Elternteil / betroffene Familie</option>
-              <option value="Möglicher Träger / Politik">Möglicher Träger / Politik</option>
-              <option value="Presse / Öffentlichkeit">Presse / Öffentlichkeit</option>
-              <option value="Allgemeine Unterstützung">Allgemeine Unterstützung</option>
-            </select>
+            <article class="card card-accent-sage">
+              <div class="stat-number">1 Herzensort</div>
+              <h3>Eine beliebte Einrichtung</h3>
+              <p>
+                Die Krippe Pinocchio wird von Eltern geschätzt und von Kindern geliebt. Eine funktionierende,
+                beliebte Einrichtung einfach aufzugeben, wäre ein Verlust für die gesamte Gemeinde.
+              </p>
+            </article>
           </div>
+        </section>
 
-          <div class="field">
-            <label for="contact-message">Nachricht</label>
-            <textarea id="contact-message" name="message" rows="4" placeholder="Wie können wir gemeinsam helfen oder wer kann weitervermitteln?" required></textarea>
+        <!-- Emotionaler Brief der Eltern -->
+        <section class="section-block" aria-labelledby="letter-heading">
+          <div class="letter-box">
+            <span class="eyebrow">Warum wir nicht schweigen können</span>
+            <h2 id="letter-heading" class="section-heading">Ein Wort aus Sicht der Eltern</h2>
+            <p class="letter-quote">
+              „Wenn ein ein- oder zweijähriges Kind morgens lächelnd die Arme nach seiner Erzieherin ausstreckt,
+              dann spürt man als Mutter oder Vater sofort: Hier ist mein Kind sicher. Hier wird es gesehen,
+              getröstet und begleitet.“
+            </p>
+            <p>
+              Die Nachricht über die Insolvenz der AWO family GmbH hat uns wie ein Schock getroffen. Noch schwerer
+              wiegt jedoch das Signal aus dem Rathaus: Dass der Bürgermeister den Standort nicht weiterführen möchte.
+              Für Familien bedeutet das nicht nur organisatorische Verzweiflung und die Frage, wie Beruf und Familie
+              weitergehen sollen – es bedeutet für unsere Kleinsten den Verlust ihres vertrauten zweiten Zuhauses.
+            </p>
+            <p>
+              Wir verstehen, dass kommunale Haushalte und Trägerwechsel Herausforderungen mit sich bringen. Aber genau
+              dafür braucht eine Gemeinde Mut und Verantwortung: Nicht einfach zuzuschauen, wie eine beliebte Krippe
+              verschwindet, sondern gemeinsam nach Lösungen zu suchen.
+            </p>
+            <div class="letter-signature">Die Eltern der Krippe Pinocchio</div>
           </div>
+        </section>
 
-          <div class="form-actions">
-            <button type="submit" class="btn btn-primary">Nachricht vorbereiten</button>
-            <button type="button" id="copy-message-btn" class="btn btn-secondary" hidden>Nachricht kopieren</button>
+        <!-- Forderung -->
+        <section class="section-block" aria-labelledby="demands-heading">
+          <h2 id="demands-heading" class="section-heading">Wofür wir kämpfen</h2>
+          <p class="section-intro">
+            Wir suchen keine Schuldigen, sondern eine Lösung – konstruktiv, beharrlich und mit offenem Herzen für
+            unsere Kinder und das Team der Krippe Pinocchio.
+          </p>
+
+          <ul class="demand-list">
+            <li class="demand-item">
+              <span class="demand-num" aria-hidden="true">1</span>
+              <div>
+                <strong>Weiterführung des Standorts prüfen und ermöglichen:</strong>
+                <p style="margin: 0.25rem 0 0; color: var(--text-muted);">
+                  Wir bitten den Bürgermeister und die Gemeinde eindringlich, die Übernahme und Weiterführung der
+                  Krippe Pinocchio ernsthaft und transparent zu prüfen.
+                </p>
+              </div>
+            </li>
+            <li class="demand-item">
+              <span class="demand-num" aria-hidden="true">2</span>
+              <div>
+                <strong>Aktive Unterstützung bei der Suche nach einem neuen Träger:</strong>
+                <p style="margin: 0.25rem 0 0; color: var(--text-muted);">
+                  Falls die Gemeinde die Einrichtung nicht selbst weiterführt, erwarten wir zumindest tatkräftige
+                  Hilfe, Gespräche und Brückenbau, damit ein anderer geeigneter Träger den Standort übernehmen kann.
+                </p>
+              </div>
+            </li>
+            <li class="demand-item">
+              <span class="demand-num" aria-hidden="true">3</span>
+              <div>
+                <strong>Perspektive für rund 10 Mitarbeitende und alle Familien:</strong>
+                <p style="margin: 0.25rem 0 0; color: var(--text-muted);">
+                  Das eingespielte Team und die Betreuungsplätze für Kinder von 1 bis 3 Jahren gehören zusammen.
+                  Beides darf nicht leichtfertig zerschlagen werden.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Wie kann man helfen? -->
+        <section class="section-block" aria-labelledby="help-heading">
+          <h2 id="help-heading" class="section-heading">So können Sie uns heute unterstützen</h2>
+          <div class="share-box">
+            <p style="margin-top: 0;">
+              <strong>Jede geteilte Nachricht erhöht den Rückhalt in der Öffentlichkeit.</strong>
+              Folgen Sie unserer Initiative auf Instagram, sprechen Sie im Ort über die Situation oder teilen Sie
+              diesen kurzen Text in Nachbarschaftsgruppen und sozialen Netzwerken:
+            </p>
+            <div id="share-appeal-text" class="share-preview">Rettet die Krippe Pinocchio! Nach der Insolvenz der AWO family GmbH droht unserer beliebten Kinderkrippe das Aus. Ca. 10 Arbeitsplätze und wichtige Betreuungsplätze für 1- bis 3-Jährige stehen auf dem Spiel. Wir fordern Bürgermeister und Gemeinde auf: Führen Sie den Standort weiter oder helfen Sie aktiv bei der Trägersuche! Alle Infos &amp; Updates auf rettet-krippe-pinocchio.de und bei Instagram: @kinderkrippepinocchio.retten</div>
+            <div class="hero-actions">
+              <button class="btn btn-sage btn-sm" type="button" data-copy-target="share-appeal-text" data-copy-feedback="Text zum Teilen kopiert!">
+                Text kopieren
+              </button>
+              <a class="btn btn-primary btn-sm" href="kontakt.html">Zu Instagram &amp; QR-Code →</a>
+            </div>
           </div>
+        </section>
 
-          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <!-- FAQ -->
+        <section class="section-block" aria-labelledby="faq-heading">
+          <h2 id="faq-heading" class="section-heading">Häufige Fragen zur Situation</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Warum ist die Krippe Pinocchio überhaupt gefährdet?</summary>
+              <div class="faq-answer">
+                Der bisherige Träger, die AWO family GmbH, ist insolvent. Statt den beliebten Krippenstandort
+                aufzufangen oder gemeinsam mit uns einen neuen Träger zu finden, möchte der lokale Bürgermeister den
+                Standort nicht weiterführen.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Warum ist eine Schließung für Kinder von 1 bis 3 Jahren so einschneidend?</summary>
+              <div class="faq-answer">
+                In den ersten drei Lebensjahren bilden Kinder besonders tiefe Bindungen zu ihren festen
+                Bezugspersonen. Ein abrupter Verlust der Krippe reißt die Kleinsten aus ihrem sicheren Umfeld –
+                und lässt Familien oft ohne kurzfristige Alternative zurück.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Was können Außenstehende tun, die selbst kein Kind in der Krippe haben?</summary>
+              <div class="faq-answer">
+                Solidarität zeigt Wirkung: Teilen Sie unsere Seite <strong>rettet-krippe-pinocchio.de</strong>,
+                folgen Sie unserem Instagram-Kanal über die <a href="kontakt.html">Kontaktseite</a> und sprechen
+                Sie mit Bekannten oder Lokalpolitikerinnen und Lokalpolitikern über den Erhalt der Krippe.
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <div>© Elterninitiative „Rette die Krippe Pinocchio“ · <strong>rettet-krippe-pinocchio.de</strong></div>
+          <nav class="footer-links" aria-label="Fußzeile">
+            <a href="wer-sind-wir.html">Wer sind wir?</a>
+            <a href="presse.html">Beiträge in der Presse</a>
+            <a href="kontakt.html">Kontakt &amp; Instagram</a>
+            <a href="https://www.awo-family.de/kindertagesstaetten/alsbach-haehnlein/krippe-pinocchio/" target="_blank" rel="noopener noreferrer">AWO Krippe Pinocchio ↗</a>
+          </nav>
+        </footer>
+
       </div>
-    </section>
-  </main>
+    </main>
+  </div>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> Elterninitiative „Rettet die Krippe Pinocchio“ &middot; Hinweis: Platzhalter vor Veröffentlichung mit Impressum &amp; Kontaktdaten ergänzen.</p>
-      <a href="#top">Nach oben &uarr;</a>
-    </div>
-  </footer>
+  <script src="js/main.js"></script>
 </body>
 </html>
